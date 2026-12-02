@@ -1,0 +1,18 @@
+{
+  "client_id": "https://jvschakri-create.github.io/Aspen-Oauth/client-metadata.json",
+  "client_name": "Aspen Postman Test Client",
+  "redirect_uris": [
+    "https://oauth.pstmn.io/v1/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:token-exchange"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile",
+  "dpop_bound_access_tokens": false
+}
